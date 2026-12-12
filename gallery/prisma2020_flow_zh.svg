@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="680" viewBox="0 0 1160 680" role="img">
+<title>PRISMA 2020 文献筛选流程图</title>
+<desc>PRISMA 2020 声明结构 · 四项守恒恒等式已校验</desc>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1160" height="680" fill="#ffffff"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<text x="580" y="48" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">PRISMA 2020 文献筛选流程图</text>
+<text x="580" y="72" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="middle">识别、筛选与纳入计数，附算术守恒校验</text>
+<rect x="30" y="98" width="32" height="84" rx="3" fill="#e6edf7" stroke="none"/><text transform="translate(46 140) rotate(-90)" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e3a5f" letter-spacing="0.6">识别</text>
+<rect x="30" y="214" width="32" height="338" rx="3" fill="#e9f1e5" stroke="none"/><text transform="translate(46 383) rotate(-90)" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#2f4a22" letter-spacing="0.6">筛选</text>
+<rect x="30" y="544" width="32" height="84" rx="3" fill="#f8efe1" stroke="none"/><text transform="translate(46 586) rotate(-90)" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#5a3d18" letter-spacing="0.6">纳入</text>
+<rect x="92" y="108" width="470" height="64" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="126" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="600" text-anchor="start">数据库与注册库识别到的记录</text>
+<text x="106" y="144" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">（n = 1,240）</text>
+<rect x="640" y="124" width="420" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="148" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">筛选前剔除的记录：</text>
+<text x="654" y="170" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">重复记录（n = 312）</text>
+<path d="M 562 140 L 636 155" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="226" width="470" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="252" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="600" text-anchor="start">已筛选记录</text>
+<text x="106" y="274" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 928)</text>
+<rect x="640" y="226" width="420" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="252" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">排除的记录</text>
+<text x="654" y="274" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 840)</text>
+<path d="M 562 257 L 636 257" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="332" width="470" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="358" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="600" text-anchor="start">检索获取的报告</text>
+<text x="106" y="380" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 88)</text>
+<rect x="640" y="332" width="420" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="358" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">未获取的报告</text>
+<text x="654" y="380" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 4)</text>
+<path d="M 562 363 L 636 363" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<path d="M 327 288 L 327 328" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<path d="M 327 394 L 327 434" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="438" width="470" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="464" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="600" text-anchor="start">评估合格性的报告</text>
+<text x="106" y="486" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 84)</text>
+<rect x="640" y="434" width="420" height="102" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="458" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">排除的报告：</text>
+<text x="658" y="480" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="start">Wrong population（n = 32）</text>
+<text x="658" y="500" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="start">No control（n = 18）</text>
+<text x="658" y="520" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="start">Protocol only（n = 10）</text>
+<path d="M 562 469 L 636 464" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<path d="M 327 500 L 327 550" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="554" width="470" height="64" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="582" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="600" text-anchor="start">纳入综述的研究</text>
+<text x="106" y="604" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">(n = 24)</text>
+<text x="30" y="654" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#6b7280" font-weight="normal" text-anchor="start">PRISMA 2020 声明结构 · 四项守恒恒等式已校验</text>
+</g>
+</svg>

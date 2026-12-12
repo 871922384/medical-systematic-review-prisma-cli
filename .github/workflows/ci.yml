@@ -1,0 +1,124 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+  gallery:
+    name: Gallery determinism
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate committed artefacts
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+          mkdir -p /tmp/gallery-check
+          prisma-review dedup examples/pubmed_demo.ris examples/embase_demo.bib examples/scopus_demo.csv \
+            --out-ris /tmp/gallery-check/merged.ris \
+            --out-bib /tmp/gallery-check/merged.bib \
+            --out-csv /tmp/gallery-check/merged.csv \
+            --counts-out /tmp/gallery-check/dedup_counts.json > /dev/null
+          prisma-review flow --identified 1240 --duplicates 312 --screened 928 \
+            --excluded-ta 840 --sought 88 --not-retrieved 4 --assessed 84 \
+            --excluded-ft "Wrong population:32,No control:18,Protocol only:10" \
+            --included 24 --title "Synthetic demonstration review of exercise in hypertension" \
+            --out /tmp/gallery-check/prisma2020_flow.svg
+          prisma-review flow --lang zh --identified 1240 --duplicates 312 --screened 928 \
+            --excluded-ta 840 --sought 88 --not-retrieved 4 --assessed 84 \
+            --excluded-ft "Wrong population:32,No control:18,Protocol only:10" \
+            --included 24 --out /tmp/gallery-check/prisma2020_flow_zh.svg
+          prisma-review rob2 --input examples/rob2_sample.csv \
+            --out-traffic /tmp/gallery-check/rob2_sample_traffic.svg \
+            --out-summary /tmp/gallery-check/rob2_sample_summary.svg \
+            --json > /tmp/gallery-check/rob2_sample_counts.json
+          prisma-review checklist --lang en --format md --out /tmp/gallery-check/prisma2020_checklist.md
+      - name: Compare with committed gallery
+        run: |
+          status=0
+          for f in merged.ris merged.bib merged.csv dedup_counts.json prisma2020_flow.svg \
+                   prisma2020_flow_zh.svg rob2_sample_traffic.svg rob2_sample_summary.svg \
+                   rob2_sample_counts.json prisma2020_checklist.md; do
+            if ! cmp "gallery/$f" "/tmp/gallery-check/$f"; then
+              echo "::error file=gallery/$f::$f differs from freshly rendered output"
+              status=1
+            fi
+          done
+          python - <<'PY'
+          import glob
+          import xml.etree.ElementTree as ET
+          for path in sorted(glob.glob("gallery/*.svg")):
+              ET.parse(path)
+              print("well-formed:", path)
+          PY
+          exit $status
+
+  build:
+    name: Wheel build and CLI smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build wheel
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build --wheel
+      - name: Install wheel in a clean environment and run the real CLI
+        run: |
+          python -m venv /tmp/venv
+          /tmp/venv/bin/pip install dist/*.whl
+          /tmp/venv/bin/prisma-review --version
+          /tmp/venv/bin/prisma-review checklist --lang en --format json \
+            | /tmp/venv/bin/python -c "import json,sys; d=json.load(sys.stdin); assert d['items_total'] == 27"
+          /tmp/venv/bin/prisma-review flow --identified 100 --duplicates 10 --screened 90 \
+            --excluded-ta 60 --sought 30 --not-retrieved 5 --assessed 25 \
+            --excluded-ft "Other:15" --included 10 --out /tmp/smoke-flow.svg
+          /tmp/venv/bin/python - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("/tmp/smoke-flow.svg").getroot()
+          assert root.tag.endswith("svg")
+          print("wheel smoke test: SVG is well-formed")
+          PY
+          /tmp/venv/bin/prisma-review rob2 --input examples/rob2_sample.csv \
+            --out-traffic /tmp/smoke-traffic.svg --out-summary /tmp/smoke-summary.svg
+          /tmp/venv/bin/python - <<'PY'
+          import xml.etree.ElementTree as ET
+          for path in ("/tmp/smoke-traffic.svg", "/tmp/smoke-summary.svg"):
+              ET.parse(path)
+          print("wheel smoke test: RoB 2 plots are well-formed")
+          PY
+      - name: Upload wheel artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wheel
+          path: dist/*.whl

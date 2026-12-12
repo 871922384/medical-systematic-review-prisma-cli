@@ -1,0 +1,17 @@
+{
+  "identified_per_source": {
+    "pubmed_demo.ris": 5,
+    "embase_demo.bib": 4,
+    "scopus_demo.csv": 4
+  },
+  "identified_total": 13,
+  "duplicates_removed": 4,
+  "records_screened": 9,
+  "duplicates_by_level": {
+    "doi": 1,
+    "pmid": 1,
+    "title_year": 2
+  },
+  "records_with_doi": 8,
+  "records_with_pmid": 4
+}

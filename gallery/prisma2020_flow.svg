@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="706" viewBox="0 0 1160 706" role="img">
+<title>PRISMA 2020 flow diagram</title>
+<desc>PRISMA 2020 statement structure · four conservation identities validated</desc>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="1160" height="706" fill="#ffffff"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<text x="580" y="48" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">PRISMA 2020 flow diagram</text>
+<text x="580" y="72" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="middle">Identification, screening and inclusion counts with arithmetic validation</text>
+<text x="580" y="94" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2933" font-weight="600" text-anchor="middle">Synthetic demonstration review of exercise in hypertension</text>
+<rect x="30" y="124" width="32" height="84" rx="3" fill="#e6edf7" stroke="none"/><text transform="translate(46 166) rotate(-90)" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e3a5f" letter-spacing="0.6">Identification</text>
+<rect x="30" y="240" width="32" height="338" rx="3" fill="#e9f1e5" stroke="none"/><text transform="translate(46 409) rotate(-90)" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#2f4a22" letter-spacing="0.6">Screening</text>
+<rect x="30" y="570" width="32" height="84" rx="3" fill="#f8efe1" stroke="none"/><text transform="translate(46 612) rotate(-90)" text-anchor="middle" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#5a3d18" letter-spacing="0.6">Included</text>
+<rect x="92" y="134" width="470" height="64" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="152" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="600" text-anchor="start">Records identified from databases and registers</text>
+<text x="106" y="170" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 1,240)</text>
+<rect x="640" y="150" width="420" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="174" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">Records removed before screening:</text>
+<text x="654" y="196" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">Duplicate records removed (n = 312)</text>
+<path d="M 562 166 L 636 181" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="252" width="470" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="278" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="600" text-anchor="start">Records screened</text>
+<text x="106" y="300" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 928)</text>
+<rect x="640" y="252" width="420" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="278" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">Records excluded</text>
+<text x="654" y="300" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 840)</text>
+<path d="M 562 283 L 636 283" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="358" width="470" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="384" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="600" text-anchor="start">Reports sought for retrieval</text>
+<text x="106" y="406" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 88)</text>
+<rect x="640" y="358" width="420" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="384" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">Reports not retrieved</text>
+<text x="654" y="406" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 4)</text>
+<path d="M 562 389 L 636 389" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<path d="M 327 314 L 327 354" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<path d="M 327 420 L 327 460" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="464" width="470" height="62" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="490" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2933" font-weight="600" text-anchor="start">Reports assessed for eligibility</text>
+<text x="106" y="512" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#4b5563" font-weight="normal" text-anchor="start">(n = 84)</text>
+<rect x="640" y="460" width="420" height="102" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="654" y="484" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">Reports excluded:</text>
+<text x="658" y="506" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="start">Wrong population (n = 32)</text>
+<text x="658" y="526" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="start">No control (n = 18)</text>
+<text x="658" y="546" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563" font-weight="normal" text-anchor="start">Protocol only (n = 10)</text>
+<path d="M 562 495 L 636 490" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<path d="M 327 526 L 327 576" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+<rect x="92" y="580" width="470" height="64" rx="4" ry="4" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="106" y="608" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1f2933" font-weight="600" text-anchor="start">Studies included in review</text>
+<text x="106" y="630" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2933" font-weight="600" text-anchor="start">(n = 24)</text>
+<text x="30" y="680" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#6b7280" font-weight="normal" text-anchor="start">PRISMA 2020 statement structure · four conservation identities validated</text>
+</g>
+</svg>

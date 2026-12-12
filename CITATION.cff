@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this tool in a methods section or teaching material, cite it as below."
+title: "medical-systematic-review-prisma-cli"
+abstract: "Zero-dependency Python CLI for PRISMA 2020 flow diagrams with arithmetic validation, deterministic RIS/BibTeX/CSV de-duplication, and Cochrane RoB 2 traffic-light and summary SVG plots."
+type: software
+authors:
+  - name: "JiYan Research (极科研)"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/871922384/medical-systematic-review-prisma-cli"
+url: "https://jikeyan.cn/en/checklists/prisma/"
+keywords:
+  - prisma-2020
+  - systematic-review
+  - risk-of-bias
+  - rob2
+  - deduplication
+  - ris
+  - bibtex
+  - svg

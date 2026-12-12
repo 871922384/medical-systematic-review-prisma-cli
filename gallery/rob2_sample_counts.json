@@ -1,0 +1,83 @@
+{
+  "total_studies": 18,
+  "domains": {
+    "D1": {
+      "name": "Randomisation process",
+      "counts": {
+        "Low": 8,
+        "Some concerns": 5,
+        "High": 5
+      },
+      "percent": {
+        "Low": 44.4,
+        "Some concerns": 27.8,
+        "High": 27.8
+      }
+    },
+    "D2": {
+      "name": "Deviations from intended interventions",
+      "counts": {
+        "Low": 8,
+        "Some concerns": 8,
+        "High": 2
+      },
+      "percent": {
+        "Low": 44.4,
+        "Some concerns": 44.4,
+        "High": 11.1
+      }
+    },
+    "D3": {
+      "name": "Missing outcome data",
+      "counts": {
+        "Low": 13,
+        "Some concerns": 4,
+        "High": 1
+      },
+      "percent": {
+        "Low": 72.2,
+        "Some concerns": 22.2,
+        "High": 5.6
+      }
+    },
+    "D4": {
+      "name": "Measurement of the outcome",
+      "counts": {
+        "Low": 10,
+        "Some concerns": 8,
+        "High": 0
+      },
+      "percent": {
+        "Low": 55.6,
+        "Some concerns": 44.4,
+        "High": 0.0
+      }
+    },
+    "D5": {
+      "name": "Selection of the reported result",
+      "counts": {
+        "Low": 8,
+        "Some concerns": 7,
+        "High": 3
+      },
+      "percent": {
+        "Low": 44.4,
+        "Some concerns": 38.9,
+        "High": 16.7
+      }
+    },
+    "Overall": {
+      "name": "Overall risk of bias",
+      "counts": {
+        "Low": 2,
+        "Some concerns": 13,
+        "High": 3
+      },
+      "percent": {
+        "Low": 11.1,
+        "Some concerns": 72.2,
+        "High": 16.7
+      }
+    }
+  }
+}

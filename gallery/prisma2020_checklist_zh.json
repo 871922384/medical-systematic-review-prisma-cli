@@ -1,0 +1,245 @@
+{
+  "standard": "PRISMA 2020",
+  "version": "2020",
+  "language": "zh",
+  "items_total": 27,
+  "sections": [
+    {
+      "key": "TITLE",
+      "title": "标题"
+    },
+    {
+      "key": "ABSTRACT",
+      "title": "摘要"
+    },
+    {
+      "key": "INTRODUCTION",
+      "title": "引言"
+    },
+    {
+      "key": "METHODS",
+      "title": "方法"
+    },
+    {
+      "key": "RESULTS",
+      "title": "结果"
+    },
+    {
+      "key": "DISCUSSION",
+      "title": "讨论"
+    },
+    {
+      "key": "OTHER",
+      "title": "其他信息"
+    }
+  ],
+  "items": [
+    {
+      "number": 1,
+      "section": "TITLE",
+      "section_title": "标题",
+      "subsection": "标题",
+      "title": "在标题中明确报告为系统综述。"
+    },
+    {
+      "number": 2,
+      "section": "ABSTRACT",
+      "section_title": "摘要",
+      "subsection": "摘要",
+      "title": "按 PRISMA 2020 摘要清单提交结构式摘要。"
+    },
+    {
+      "number": 3,
+      "section": "INTRODUCTION",
+      "section_title": "引言",
+      "subsection": "背景",
+      "title": "结合现有知识说明开展本综述的理由。"
+    },
+    {
+      "number": 4,
+      "section": "INTRODUCTION",
+      "section_title": "引言",
+      "subsection": "目的",
+      "title": "明确陈述本综述要回答的目标或问题。"
+    },
+    {
+      "number": 5,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "纳入标准",
+      "title": "说明纳入与排除标准，以及合并分析时研究的分组方式。"
+    },
+    {
+      "number": 6,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "信息来源",
+      "title": "列出检索或咨询的全部数据库、注册库、网站、机构、参考文献列表等来源，并注明各来源最后检索或咨询的日期。"
+    },
+    {
+      "number": 7,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "检索策略",
+      "title": "给出全部数据库、注册库与网站的完整检索式，包括所用过滤器与限制条件。"
+    },
+    {
+      "number": 8,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "筛选流程",
+      "title": "说明判定研究是否符合纳入标准的方法：每条记录与每份全文由几位评价者筛选、是否独立完成，以及是否使用自动化工具。"
+    },
+    {
+      "number": 9,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "资料提取流程",
+      "title": "说明从报告中提取资料的方法：提取人数、是否独立、向原作者索取或核对资料的流程，以及是否使用自动化工具。"
+    },
+    {
+      "number": 10,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "资料条目",
+      "title": "列出并定义拟收集的全部结局指标与其他变量，以及处理缺失或不明确信息时所作假设。"
+    },
+    {
+      "number": 11,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "偏倚风险评估",
+      "title": "说明纳入研究的偏倚风险评估方法：所用工具、每项研究的评价人数与独立性，以及是否使用自动化工具。"
+    },
+    {
+      "number": 12,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "效应指标",
+      "title": "说明每个结局在合并或呈现结果时采用的效应指标。"
+    },
+    {
+      "number": 13,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "合并方法",
+      "title": "说明各次合并纳入哪些研究的判定过程、数据准备方法、制表或可视化方法、合并方法及选择理由，以及探讨异质性来源的方法。"
+    },
+    {
+      "number": 14,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "报告偏倚评估",
+      "title": "说明评估因报告偏倚导致缺失结果风险的方法。"
+    },
+    {
+      "number": 15,
+      "section": "METHODS",
+      "section_title": "方法",
+      "subsection": "证据确定性评估",
+      "title": "说明评估某结局证据体确定性的方法。"
+    },
+    {
+      "number": 16,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "研究筛选",
+      "title": "描述检索与筛选结果，从识别记录数到最终纳入研究数，建议附流程图。"
+    },
+    {
+      "number": 17,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "研究特征",
+      "title": "引用纳入研究并呈现其基本特征。"
+    },
+    {
+      "number": 18,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "研究偏倚风险",
+      "title": "呈现每项纳入研究的偏倚风险评估结果。"
+    },
+    {
+      "number": 19,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "单项研究结果",
+      "title": "对每个结局，呈现各研究的汇总统计量、效应估计及合适的精确度指标。"
+    },
+    {
+      "number": 20,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "合并结果",
+      "title": "对每次合并，概述纳入研究的特征与偏倚风险，报告全部统计合并结果、异质性来源分析结果与敏感性分析结果。"
+    },
+    {
+      "number": 21,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "报告偏倚",
+      "title": "呈现每次合并中因结果缺失导致偏倚风险的评估结果。"
+    },
+    {
+      "number": 22,
+      "section": "RESULTS",
+      "section_title": "结果",
+      "subsection": "证据确定性",
+      "title": "呈现每个结局证据体确定性的评估结果。"
+    },
+    {
+      "number": 23,
+      "section": "DISCUSSION",
+      "section_title": "讨论",
+      "subsection": "讨论",
+      "title": "结合其他证据对结果作总体解释，讨论纳入证据的局限、综述过程的局限，以及对实践、政策与未来研究的启示。"
+    },
+    {
+      "number": 24,
+      "section": "OTHER",
+      "section_title": "其他信息",
+      "subsection": "注册与方案",
+      "title": "提供注册信息与注册号，或说明未注册；描述对方案的修改，并说明对注册信息所作修改及原因。"
+    },
+    {
+      "number": 25,
+      "section": "OTHER",
+      "section_title": "其他信息",
+      "subsection": "资助",
+      "title": "说明财务或非财务支持来源，以及资助方或发起方在本综述中的作用。"
+    },
+    {
+      "number": 26,
+      "section": "OTHER",
+      "section_title": "其他信息",
+      "subsection": "利益冲突",
+      "title": "声明综述作者的任何利益冲突。"
+    },
+    {
+      "number": 27,
+      "section": "OTHER",
+      "section_title": "其他信息",
+      "subsection": "数据与代码可得性",
+      "title": "报告下列材料的公开可得情况与获取位置：资料提取表模板、从纳入研究提取的数据、分析所用数据、分析代码，以及综述使用的其他材料。"
+    }
+  ],
+  "links": {
+    "checklist_en": "https://global.jikeyan.cn/en/checklists/prisma/",
+    "checklist_zh": "https://jikeyan.cn/checklists/prisma/",
+    "mesh_matrix": "https://global.jikeyan.cn/en/mesh/"
+  },
+  "related_tools": [
+    {
+      "name": "jikeyan-research-mcp",
+      "url": "https://github.com/871922384/jikeyan-research-mcp",
+      "what": "No-auth MCP tools including the PRISMA reporting checklist tool."
+    },
+    {
+      "name": "pubmed-mesh-clinical-queries-cli",
+      "url": "https://github.com/871922384/pubmed-mesh-clinical-queries-cli",
+      "what": "Balanced PubMed, Europe PMC and OpenAlex query builder with a PRISMA-S record."
+    }
+  ],
+  "note": "条目为 PRISMA 2020 声明的方法学教学与排版辅助摘要，权威文本以声明原文为准。"
+}

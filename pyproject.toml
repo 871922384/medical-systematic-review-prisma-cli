@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medical-systematic-review-prisma-cli"
+version = "1.0.0"
+description = "Zero-dependency Python CLI for PRISMA 2020 systematic reviews: a publication-grade SVG flow diagram with arithmetic validation, deterministic RIS/BibTeX/CSV de-duplication, and Cochrane RoB 2 traffic-light plus weighted summary SVG plots."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "JiYan Research (极科研)" }]
+keywords = [
+  "prisma-2020",
+  "systematic-review",
+  "meta-analysis",
+  "risk-of-bias",
+  "rob2",
+  "screening",
+  "deduplication",
+  "ris",
+  "bibtex",
+  "svg",
+  "clinical-research",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Text Processing :: Markup",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.scripts]
+prisma-review = "prisma_review_cli.cli:main"
+
+[project.urls]
+Homepage = "https://global.jikeyan.cn/en/"
+Repository = "https://github.com/871922384/medical-systematic-review-prisma-cli"
+Issues = "https://github.com/871922384/medical-systematic-review-prisma-cli/issues"
+Documentation = "https://jikeyan.cn/en/checklists/prisma/"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+prisma_review_cli = ["py.typed"]
